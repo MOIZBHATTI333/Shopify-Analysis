@@ -1,0 +1,1201 @@
+customer_id,first_name,last_name,region,channel,signup_date,is_subscriber
+1,Elijah,Martinez,South,Paid Social,2024-03-23,1
+2,Liam,Anderson,Northeast,Organic Search,2023-09-07,1
+3,Benjamin,Brown,International,Referral,2022-01-15,1
+4,Chen,Davis,West,Organic Search,2023-06-27,1
+5,Evelyn,Thompson,West,Direct,2023-04-15,1
+6,Aisha,Jones,Midwest,Organic Search,2024-10-27,1
+7,Oliver,Anderson,Midwest,Email,2022-08-30,0
+8,Scarlett,Martinez,Northeast,Organic Search,2024-09-12,1
+9,Chen,Jackson,West,Direct,2022-03-20,0
+10,Ethan,Martinez,West,Organic Search,2022-07-23,1
+11,James,Brown,South,Email,2024-05-21,1
+12,Maria,Thomas,Midwest,Direct,2024-04-27,1
+13,Mia,Johnson,West,Organic Search,2023-04-24,0
+14,Mia,White,West,Organic Search,2022-06-09,0
+15,Emma,Garcia,South,Email,2022-08-29,0
+16,Sofia,Taylor,Midwest,Direct,2022-02-08,0
+17,Oliver,Garcia,South,Email,2023-01-21,0
+18,Emma,Miller,West,Direct,2024-01-02,0
+19,Emma,Smith,South,Organic Search,2022-12-20,0
+20,Alexander,Martinez,South,Organic Search,2022-04-18,1
+21,Elijah,Smith,South,Email,2024-04-12,1
+22,Maria,Brown,International,Organic Search,2023-02-17,1
+23,Evelyn,Thompson,South,Email,2023-11-09,1
+24,Michael,Jackson,Midwest,Organic Search,2022-03-10,1
+25,Noah,Thomas,International,Paid Social,2024-11-07,1
+26,Elijah,Brown,International,Referral,2024-08-26,0
+27,Elijah,Moore,South,Organic Search,2023-09-27,0
+28,William,Garcia,Northeast,Organic Search,2024-10-29,0
+29,Isabella,Anderson,South,Paid Social,2022-01-01,1
+30,Benjamin,Martin,Midwest,Email,2023-05-16,1
+31,Abigail,Williams,West,Paid Social,2022-09-21,1
+32,Daniel,Davis,Northeast,Email,2022-05-26,0
+33,Maria,Davis,West,Organic Search,2022-02-07,0
+34,Charlotte,Miller,Northeast,Email,2023-12-09,0
+35,Ethan,Smith,South,Paid Social,2022-08-18,0
+36,Emma,Garcia,Midwest,Direct,2023-10-23,0
+37,Emma,Brown,Northeast,Paid Social,2024-05-15,1
+38,Evelyn,Taylor,Midwest,Email,2024-05-18,0
+39,Charlotte,White,Midwest,Email,2024-02-24,1
+40,Oliver,Davis,West,Direct,2023-12-01,0
+41,Ethan,Davis,West,Email,2024-01-23,1
+42,Elijah,Taylor,West,Organic Search,2023-02-27,0
+43,Michael,Jones,West,Organic Search,2023-08-19,0
+44,Benjamin,Jackson,West,Paid Social,2024-04-22,1
+45,Michael,Smith,Midwest,Paid Social,2024-06-26,0
+46,Mia,Anderson,Midwest,Paid Social,2022-01-10,0
+47,Harper,White,Midwest,Referral,2023-10-13,0
+48,Charlotte,Lee,Midwest,Paid Social,2023-02-28,1
+49,Emily,Garcia,South,Email,2023-09-21,0
+50,James,Moore,International,Referral,2024-04-09,1
+51,Liam,Martin,Northeast,Organic Search,2023-10-28,1
+52,Elijah,Taylor,West,Organic Search,2023-12-08,0
+53,Oliver,Williams,South,Email,2023-10-17,1
+54,Emma,Williams,Northeast,Organic Search,2023-06-28,0
+55,Noah,Smith,Northeast,Email,2023-01-20,0
+56,Mason,Miller,West,Paid Social,2022-06-27,1
+57,Evelyn,Brown,West,Paid Social,2024-07-30,0
+58,James,Anderson,West,Organic Search,2024-06-17,1
+59,Chen,Davis,International,Paid Social,2022-11-05,1
+60,Ella,Brown,Midwest,Direct,2024-07-21,0
+61,Charlotte,Thomas,Northeast,Organic Search,2024-04-07,1
+62,Daniel,Lee,Northeast,Organic Search,2023-10-15,1
+63,Michael,Jones,International,Email,2023-12-16,1
+64,Evelyn,White,Northeast,Referral,2023-02-24,0
+65,Oliver,Taylor,South,Direct,2024-07-09,0
+66,Emma,Martin,Midwest,Organic Search,2023-12-02,1
+67,Scarlett,Taylor,Northeast,Organic Search,2024-02-07,1
+68,Oliver,Martinez,West,Email,2023-06-13,1
+69,Emily,Jackson,South,Organic Search,2023-01-10,1
+70,Michael,Lee,Midwest,Email,2024-09-30,1
+71,Michael,Davis,West,Organic Search,2023-09-21,1
+72,Mia,Jackson,Northeast,Paid Social,2024-04-04,0
+73,Oliver,Anderson,Northeast,Paid Social,2023-12-06,1
+74,Emily,White,West,Organic Search,2022-07-05,0
+75,Oliver,Thompson,Northeast,Organic Search,2024-01-23,1
+76,Emma,Thomas,International,Direct,2023-04-06,1
+77,Maria,Johnson,West,Paid Social,2023-03-03,1
+78,Aisha,Smith,Northeast,Organic Search,2024-02-02,1
+79,Maria,Martinez,South,Paid Social,2022-10-14,0
+80,Amelia,Williams,South,Direct,2023-09-15,1
+81,Isabella,Williams,Northeast,Organic Search,2024-05-24,0
+82,Evelyn,Davis,West,Email,2024-07-30,0
+83,Scarlett,Jackson,South,Direct,2023-04-07,1
+84,Alexander,Miller,Northeast,Email,2022-06-04,0
+85,Sofia,White,West,Organic Search,2023-01-08,1
+86,Amelia,Anderson,West,Paid Social,2024-07-11,1
+87,Chen,Davis,South,Organic Search,2023-12-07,0
+88,Ella,Miller,Midwest,Email,2024-10-24,1
+89,Daniel,Jones,Northeast,Email,2023-02-17,1
+90,Isabella,Martin,West,Organic Search,2024-06-03,1
+91,Lucas,White,Northeast,Email,2023-02-27,1
+92,Emily,Taylor,West,Organic Search,2023-11-03,0
+93,Daniel,Smith,West,Organic Search,2024-11-13,0
+94,Alexander,Garcia,Northeast,Organic Search,2022-03-04,1
+95,Mason,Jackson,Northeast,Direct,2022-10-09,0
+96,Charlotte,Taylor,South,Organic Search,2023-06-25,1
+97,Michael,Lee,West,Organic Search,2023-10-02,1
+98,Maria,Martin,International,Direct,2024-05-04,1
+99,Scarlett,Thompson,West,Organic Search,2023-09-20,0
+100,Charlotte,Johnson,West,Direct,2023-12-19,1
+101,Benjamin,Johnson,South,Email,2024-08-29,1
+102,Michael,Lee,Northeast,Referral,2023-11-12,1
+103,Michael,Garcia,International,Email,2023-01-07,1
+104,Daniel,Brown,West,Paid Social,2022-12-16,1
+105,Michael,Anderson,West,Direct,2024-02-14,1
+106,Emma,Martin,West,Direct,2024-01-04,1
+107,Emily,Jones,South,Referral,2024-02-29,0
+108,Elijah,Thompson,West,Email,2023-10-07,1
+109,Mason,Lee,West,Email,2024-06-30,0
+110,Harper,White,South,Paid Social,2023-06-01,1
+111,Mason,Moore,International,Direct,2023-01-06,1
+112,Michael,Moore,Midwest,Organic Search,2024-01-05,1
+113,Amelia,Johnson,Northeast,Direct,2022-08-25,1
+114,Scarlett,Martin,International,Organic Search,2022-06-05,1
+115,Charlotte,Jones,International,Organic Search,2022-08-12,1
+116,Michael,Moore,Midwest,Organic Search,2024-08-26,0
+117,William,Taylor,Midwest,Direct,2024-04-08,0
+118,Maria,Williams,Midwest,Paid Social,2024-04-20,1
+119,Emily,Williams,Northeast,Organic Search,2022-12-20,1
+120,Benjamin,Garcia,West,Email,2022-06-06,0
+121,Isabella,Thomas,International,Organic Search,2022-03-29,1
+122,Abigail,Garcia,West,Paid Social,2024-05-29,1
+123,Abigail,Davis,West,Direct,2024-08-20,1
+124,Oliver,Martin,Northeast,Organic Search,2024-09-17,1
+125,Abigail,White,West,Direct,2023-03-23,1
+126,Isabella,Jackson,South,Organic Search,2024-07-01,0
+127,Scarlett,Lee,South,Organic Search,2023-08-21,1
+128,Michael,Anderson,South,Paid Social,2023-04-05,1
+129,Mason,Johnson,Midwest,Paid Social,2022-01-13,0
+130,Alexander,Davis,Northeast,Direct,2023-03-21,0
+131,Oliver,Jones,South,Email,2024-08-22,0
+132,Ella,Martin,International,Email,2023-04-25,1
+133,Elijah,Jackson,South,Organic Search,2023-04-04,1
+134,Lucas,Thompson,West,Paid Social,2023-07-23,0
+135,Ella,Anderson,Midwest,Organic Search,2024-01-19,0
+136,Liam,Davis,South,Organic Search,2022-04-27,0
+137,Mia,Williams,Northeast,Referral,2024-05-15,0
+138,Mia,Martinez,West,Paid Social,2023-12-08,1
+139,Abigail,Davis,Midwest,Referral,2022-06-18,1
+140,Evelyn,Davis,Northeast,Referral,2023-05-25,0
+141,Ethan,Jackson,Northeast,Paid Social,2023-04-15,1
+142,Aisha,Brown,West,Organic Search,2024-02-05,1
+143,Abigail,White,Northeast,Paid Social,2023-07-31,1
+144,Ethan,Brown,Northeast,Organic Search,2023-10-07,0
+145,Maria,Thomas,Northeast,Referral,2023-03-11,1
+146,Aisha,Thomas,South,Organic Search,2023-07-18,1
+147,Oliver,Miller,International,Paid Social,2023-09-11,0
+148,Abigail,Miller,International,Direct,2022-05-23,0
+149,Emma,Jones,Northeast,Organic Search,2023-06-03,0
+150,Noah,Miller,West,Direct,2024-05-10,0
+151,James,Martinez,West,Email,2024-07-14,0
+152,Ella,Garcia,West,Organic Search,2023-01-25,1
+153,Ella,Davis,Midwest,Organic Search,2023-07-11,1
+154,Emily,Jackson,West,Organic Search,2022-07-16,1
+155,Lucas,Brown,Northeast,Paid Social,2023-07-17,1
+156,Lucas,Anderson,West,Email,2024-10-20,1
+157,Scarlett,Moore,International,Organic Search,2024-01-15,1
+158,Chen,Williams,West,Email,2023-11-21,1
+159,Ethan,White,West,Organic Search,2024-08-27,0
+160,Benjamin,Thompson,South,Paid Social,2023-04-04,0
+161,Ethan,White,West,Email,2024-10-14,0
+162,Charlotte,Taylor,West,Paid Social,2022-12-21,0
+163,Charlotte,Taylor,South,Email,2023-05-01,0
+164,Chen,Williams,South,Organic Search,2024-01-07,0
+165,Ella,Jones,West,Organic Search,2023-08-02,1
+166,Abigail,Brown,Northeast,Paid Social,2023-05-28,1
+167,Scarlett,Johnson,Midwest,Referral,2023-10-20,0
+168,Lucas,Miller,Northeast,Paid Social,2024-06-16,1
+169,Scarlett,White,South,Direct,2023-06-28,1
+170,Scarlett,White,Midwest,Paid Social,2023-10-29,0
+171,Harper,Smith,Midwest,Email,2024-09-25,0
+172,Sofia,Martinez,Northeast,Email,2022-02-14,0
+173,Sofia,Jones,South,Organic Search,2022-01-10,1
+174,James,Williams,South,Organic Search,2024-09-10,0
+175,Sofia,Thomas,West,Paid Social,2023-06-14,1
+176,Chen,Johnson,South,Referral,2024-07-15,1
+177,Oliver,Martin,Midwest,Organic Search,2022-05-07,0
+178,Noah,Thompson,South,Paid Social,2023-03-01,1
+179,Mason,Lee,South,Organic Search,2024-11-19,1
+180,Maria,Smith,South,Organic Search,2024-07-20,1
+181,Isabella,Taylor,International,Email,2023-02-01,1
+182,William,White,South,Paid Social,2022-07-20,0
+183,Chen,Moore,South,Direct,2023-07-05,0
+184,Scarlett,Taylor,West,Organic Search,2022-05-01,1
+185,Isabella,Brown,Northeast,Email,2023-10-11,1
+186,Benjamin,Thomas,International,Organic Search,2024-08-18,1
+187,William,Thompson,Midwest,Organic Search,2024-07-03,1
+188,Elijah,Garcia,Midwest,Email,2022-12-11,1
+189,Alexander,Thomas,Northeast,Paid Social,2022-10-29,1
+190,Emma,Brown,International,Email,2022-08-18,1
+191,Chen,Garcia,West,Email,2024-10-15,0
+192,Alexander,Martin,Northeast,Paid Social,2024-05-25,0
+193,Elijah,Taylor,Midwest,Email,2024-08-28,1
+194,Ella,Martinez,West,Paid Social,2023-04-16,1
+195,Benjamin,Johnson,South,Organic Search,2023-12-19,1
+196,Evelyn,Thompson,Midwest,Organic Search,2022-05-21,1
+197,Benjamin,Miller,Northeast,Referral,2022-03-05,1
+198,Benjamin,Brown,South,Organic Search,2022-04-07,0
+199,Lucas,Garcia,Midwest,Referral,2022-05-12,1
+200,Lucas,Garcia,Northeast,Referral,2024-03-25,1
+201,Abigail,Johnson,International,Paid Social,2023-06-10,0
+202,Harper,Moore,Northeast,Organic Search,2022-05-27,1
+203,Scarlett,Jones,Northeast,Email,2024-07-25,1
+204,Isabella,Moore,Northeast,Organic Search,2023-06-28,1
+205,William,Taylor,Northeast,Organic Search,2024-05-18,0
+206,Lucas,Williams,Northeast,Direct,2024-11-30,0
+207,Isabella,Garcia,South,Paid Social,2023-07-18,0
+208,Emma,Jones,South,Email,2022-10-26,1
+209,Alexander,White,South,Email,2024-02-28,0
+210,Alexander,Jones,Midwest,Organic Search,2023-06-08,1
+211,Ella,Garcia,West,Organic Search,2024-08-28,0
+212,Benjamin,Anderson,West,Paid Social,2023-01-04,0
+213,Isabella,Lee,Midwest,Organic Search,2023-01-07,0
+214,Benjamin,Martin,West,Email,2024-06-05,0
+215,Sofia,Miller,Midwest,Paid Social,2023-10-13,0
+216,Amelia,Thomas,West,Organic Search,2024-09-23,1
+217,Isabella,Williams,West,Direct,2022-07-13,0
+218,Daniel,Jackson,West,Direct,2022-08-17,1
+219,James,Jackson,International,Direct,2023-06-28,1
+220,Mia,Davis,South,Organic Search,2022-05-07,1
+221,Elijah,Jones,International,Direct,2024-10-06,1
+222,Alexander,Lee,South,Direct,2022-08-04,1
+223,Noah,Jones,West,Organic Search,2023-02-02,1
+224,Alexander,Anderson,Northeast,Paid Social,2022-06-22,1
+225,Ella,Martin,West,Organic Search,2024-09-19,1
+226,James,Thompson,Midwest,Paid Social,2024-04-12,1
+227,Evelyn,Thomas,Northeast,Organic Search,2022-01-03,1
+228,Lucas,Thomas,South,Email,2022-05-13,1
+229,Harper,Smith,South,Paid Social,2024-02-28,1
+230,Oliver,Smith,South,Email,2023-08-03,1
+231,Ethan,Brown,West,Organic Search,2024-10-17,0
+232,Mia,White,Northeast,Organic Search,2022-03-10,1
+233,Benjamin,Lee,Northeast,Direct,2024-11-29,0
+234,Maria,Anderson,Midwest,Organic Search,2023-12-12,1
+235,Isabella,Thompson,Midwest,Direct,2023-05-06,1
+236,Alexander,Miller,Midwest,Paid Social,2022-02-26,1
+237,Elijah,Martinez,Midwest,Organic Search,2024-10-15,1
+238,William,Taylor,South,Direct,2023-11-15,0
+239,Oliver,Williams,South,Paid Social,2024-03-17,0
+240,Harper,Anderson,West,Email,2022-10-08,1
+241,Benjamin,Jackson,West,Email,2023-04-22,1
+242,Evelyn,Jackson,South,Paid Social,2023-07-02,1
+243,Abigail,Moore,International,Referral,2022-04-27,1
+244,Liam,Martin,Midwest,Email,2022-02-18,1
+245,Mia,Moore,West,Email,2023-07-24,0
+246,Mia,Thomas,West,Organic Search,2023-11-30,1
+247,William,Taylor,West,Organic Search,2023-07-25,0
+248,Amelia,Thompson,West,Organic Search,2022-10-17,1
+249,Michael,Martin,Northeast,Organic Search,2023-02-09,1
+250,Noah,Brown,Northeast,Email,2024-02-03,1
+251,Chen,Taylor,West,Organic Search,2023-11-23,0
+252,Isabella,Garcia,Northeast,Paid Social,2023-03-28,0
+253,Lucas,Davis,International,Email,2023-07-16,1
+254,James,Thomas,West,Organic Search,2024-02-07,1
+255,Liam,Williams,South,Direct,2024-05-06,1
+256,Lucas,Jackson,South,Email,2024-01-14,0
+257,Ethan,Williams,Midwest,Organic Search,2023-05-08,1
+258,Ethan,Garcia,Northeast,Organic Search,2024-05-06,0
+259,Daniel,Brown,West,Paid Social,2022-03-28,1
+260,Mia,Thompson,South,Organic Search,2022-12-17,0
+261,Harper,Martinez,Midwest,Organic Search,2024-09-13,1
+262,Ethan,Garcia,South,Paid Social,2024-02-20,1
+263,Emily,Taylor,Northeast,Organic Search,2024-08-28,0
+264,Chen,Johnson,Northeast,Direct,2022-02-14,0
+265,Alexander,Jackson,Midwest,Organic Search,2022-11-24,0
+266,Isabella,Anderson,West,Direct,2024-04-27,1
+267,Benjamin,Williams,Midwest,Email,2023-04-08,0
+268,Noah,Taylor,West,Paid Social,2023-12-23,0
+269,William,Jones,South,Email,2023-06-21,0
+270,Benjamin,Brown,South,Organic Search,2023-01-11,1
+271,William,Jackson,West,Organic Search,2023-03-27,1
+272,Mason,Taylor,Midwest,Organic Search,2023-05-24,1
+273,Amelia,Anderson,West,Referral,2023-12-27,1
+274,Emma,Miller,West,Paid Social,2023-12-12,1
+275,Daniel,Lee,West,Organic Search,2024-07-17,1
+276,Oliver,Thomas,West,Organic Search,2022-07-28,0
+277,Harper,Miller,South,Paid Social,2024-06-04,1
+278,Alexander,White,South,Paid Social,2023-12-01,1
+279,Liam,Brown,International,Email,2022-07-04,1
+280,Alexander,Jones,Midwest,Organic Search,2023-07-22,1
+281,Maria,Jones,South,Paid Social,2022-03-12,0
+282,Evelyn,Thompson,Midwest,Paid Social,2022-08-20,1
+283,Evelyn,Anderson,International,Organic Search,2023-09-03,1
+284,Michael,Anderson,South,Paid Social,2024-01-31,1
+285,Charlotte,Anderson,West,Organic Search,2022-06-20,0
+286,Evelyn,Lee,Northeast,Email,2022-02-11,1
+287,Mason,Davis,Northeast,Referral,2024-06-17,0
+288,Emily,Moore,Northeast,Organic Search,2024-09-04,1
+289,Noah,Smith,Northeast,Organic Search,2022-06-20,1
+290,Charlotte,Thompson,South,Paid Social,2022-11-13,0
+291,Michael,Jones,International,Direct,2022-04-07,1
+292,Lucas,Moore,Northeast,Referral,2024-01-14,1
+293,Harper,Thomas,West,Direct,2023-06-16,0
+294,Evelyn,Lee,Midwest,Email,2023-02-15,1
+295,Isabella,Anderson,West,Paid Social,2022-12-16,0
+296,Mia,White,Northeast,Paid Social,2024-01-16,0
+297,Mason,White,Midwest,Organic Search,2022-07-09,1
+298,Isabella,Johnson,International,Direct,2022-08-16,1
+299,Ethan,Martinez,Northeast,Organic Search,2023-11-19,0
+300,Harper,Martinez,West,Direct,2023-02-26,1
+301,Maria,Thompson,Northeast,Paid Social,2023-01-12,1
+302,Michael,Lee,West,Organic Search,2023-05-29,1
+303,Sofia,Jackson,Midwest,Organic Search,2024-05-04,0
+304,Noah,Anderson,Midwest,Paid Social,2024-10-07,1
+305,Ethan,Davis,Northeast,Direct,2022-05-19,1
+306,Charlotte,Garcia,Northeast,Referral,2022-09-29,0
+307,Sofia,Anderson,West,Direct,2024-02-09,0
+308,Elijah,Anderson,West,Paid Social,2022-06-16,1
+309,Scarlett,Thompson,Northeast,Paid Social,2022-07-28,1
+310,Emily,Martin,West,Organic Search,2022-09-10,0
+311,Ella,Anderson,Northeast,Organic Search,2023-06-08,1
+312,William,Jackson,Midwest,Organic Search,2024-09-19,1
+313,Liam,Lee,West,Email,2022-10-15,1
+314,Benjamin,Martinez,West,Organic Search,2023-01-01,0
+315,Oliver,Thomas,South,Email,2022-01-18,0
+316,Sofia,Moore,West,Organic Search,2023-04-22,0
+317,Michael,Brown,International,Direct,2023-04-29,0
+318,Emma,Jones,International,Paid Social,2022-12-10,1
+319,Charlotte,White,South,Referral,2023-08-04,0
+320,Alexander,Davis,Midwest,Direct,2022-12-06,0
+321,Benjamin,Thompson,Northeast,Email,2024-03-27,0
+322,Daniel,White,West,Paid Social,2022-04-06,0
+323,Elijah,Thompson,West,Paid Social,2022-09-13,1
+324,Chen,Thompson,Northeast,Email,2024-01-30,1
+325,Benjamin,Johnson,West,Organic Search,2023-10-08,1
+326,William,Martinez,Northeast,Organic Search,2022-02-03,0
+327,Charlotte,Thomas,Northeast,Paid Social,2022-03-12,0
+328,Amelia,Johnson,Northeast,Organic Search,2022-04-18,1
+329,Emily,Jackson,West,Organic Search,2024-09-23,1
+330,William,Williams,Midwest,Paid Social,2023-08-10,0
+331,Scarlett,Thomas,Northeast,Paid Social,2024-10-12,1
+332,Emily,Davis,International,Paid Social,2022-07-17,0
+333,Abigail,White,Midwest,Referral,2023-12-21,1
+334,Mia,Jones,South,Organic Search,2023-12-17,1
+335,Maria,Jackson,International,Email,2022-06-25,0
+336,Noah,Williams,International,Direct,2023-01-09,1
+337,Emma,Johnson,West,Paid Social,2022-03-17,1
+338,Liam,Thompson,West,Organic Search,2022-03-29,0
+339,Elijah,Taylor,West,Direct,2024-06-13,1
+340,Emma,Jackson,Midwest,Referral,2024-03-20,1
+341,Ethan,Jackson,West,Referral,2022-09-30,1
+342,Abigail,Moore,West,Organic Search,2024-09-26,0
+343,Isabella,Moore,South,Paid Social,2022-08-20,1
+344,Isabella,Jones,Northeast,Organic Search,2022-12-17,0
+345,Harper,Thompson,International,Paid Social,2023-10-10,1
+346,Chen,Martin,West,Organic Search,2024-10-01,0
+347,Maria,Martinez,West,Email,2022-10-23,1
+348,Noah,White,Northeast,Organic Search,2022-04-24,1
+349,James,Miller,West,Direct,2023-04-16,0
+350,Emma,Miller,International,Organic Search,2024-01-14,1
+351,William,Martin,West,Organic Search,2023-03-16,1
+352,Amelia,Martin,South,Organic Search,2024-03-07,1
+353,Noah,Thomas,International,Paid Social,2023-05-13,1
+354,James,Martinez,West,Direct,2022-08-15,1
+355,Liam,Miller,Northeast,Email,2023-04-04,1
+356,Harper,Taylor,South,Direct,2024-02-15,1
+357,Emily,Lee,Midwest,Referral,2024-09-23,1
+358,Emily,White,Northeast,Paid Social,2022-08-06,1
+359,Maria,Thompson,International,Paid Social,2024-09-24,1
+360,Maria,Smith,Midwest,Referral,2024-11-04,1
+361,James,Miller,Midwest,Organic Search,2022-08-23,1
+362,Evelyn,Lee,South,Email,2024-11-01,0
+363,James,Smith,West,Paid Social,2023-10-01,1
+364,Lucas,Jackson,West,Referral,2022-01-27,0
+365,Lucas,Jones,International,Organic Search,2022-05-30,1
+366,Oliver,Moore,Northeast,Organic Search,2023-07-05,1
+367,Michael,Davis,International,Paid Social,2023-01-13,1
+368,Alexander,Johnson,Midwest,Organic Search,2024-10-06,1
+369,Ethan,Smith,South,Paid Social,2022-03-29,0
+370,Ella,Taylor,West,Direct,2024-09-28,1
+371,Maria,Davis,Midwest,Organic Search,2024-03-31,1
+372,Oliver,Johnson,Midwest,Direct,2024-01-09,0
+373,Mason,Johnson,Northeast,Organic Search,2024-04-23,1
+374,Mason,Jones,Midwest,Organic Search,2022-11-18,0
+375,Isabella,Garcia,Northeast,Paid Social,2022-04-30,1
+376,Harper,Taylor,Northeast,Direct,2024-11-17,1
+377,Lucas,Thomas,Northeast,Email,2022-05-02,1
+378,Evelyn,Moore,South,Direct,2023-06-14,0
+379,Amelia,Davis,South,Email,2023-12-01,1
+380,Mason,Moore,International,Paid Social,2024-11-21,1
+381,Chen,Martinez,Northeast,Email,2022-04-25,1
+382,Elijah,Thomas,Northeast,Email,2023-08-29,1
+383,Alexander,Martinez,West,Organic Search,2023-07-14,1
+384,Harper,Thompson,West,Paid Social,2024-05-15,1
+385,Evelyn,Taylor,West,Paid Social,2022-05-25,0
+386,Emily,White,West,Paid Social,2022-05-12,0
+387,Abigail,Moore,International,Paid Social,2022-09-21,1
+388,Chen,Garcia,West,Organic Search,2022-08-15,1
+389,Mia,Martinez,South,Paid Social,2022-04-30,0
+390,Noah,Martin,Northeast,Paid Social,2024-08-15,1
+391,Daniel,Moore,South,Referral,2023-06-01,0
+392,Evelyn,Jones,South,Organic Search,2024-10-08,1
+393,Elijah,Garcia,Northeast,Email,2024-01-15,0
+394,Amelia,Davis,International,Organic Search,2024-09-10,1
+395,Aisha,Miller,South,Email,2023-07-22,1
+396,James,Martin,Northeast,Email,2024-05-04,0
+397,Daniel,Jackson,West,Email,2022-04-18,0
+398,Abigail,Jones,West,Organic Search,2023-01-28,0
+399,Amelia,Moore,Midwest,Organic Search,2024-07-17,1
+400,Harper,Johnson,International,Direct,2023-10-12,0
+401,Evelyn,Williams,South,Direct,2024-04-14,1
+402,Ethan,Johnson,West,Email,2022-09-16,1
+403,Ella,Jackson,Northeast,Email,2023-05-31,1
+404,Harper,Davis,West,Organic Search,2024-03-16,1
+405,Michael,Thompson,South,Email,2024-07-03,1
+406,Charlotte,Williams,International,Paid Social,2023-04-04,1
+407,Elijah,Martin,International,Organic Search,2023-04-30,0
+408,Benjamin,Martin,South,Organic Search,2022-06-01,1
+409,James,Taylor,South,Direct,2022-06-28,0
+410,Lucas,Garcia,Northeast,Organic Search,2023-01-14,1
+411,Emma,Moore,South,Paid Social,2023-12-19,0
+412,James,Miller,West,Email,2023-09-07,1
+413,Noah,Martinez,South,Organic Search,2022-11-30,0
+414,Ella,White,Midwest,Organic Search,2022-06-08,1
+415,Abigail,Lee,South,Paid Social,2023-02-12,1
+416,William,Brown,Northeast,Paid Social,2024-08-07,1
+417,Michael,Anderson,Midwest,Email,2024-11-12,0
+418,Aisha,Davis,Northeast,Email,2023-05-02,1
+419,William,Jackson,West,Email,2024-03-04,1
+420,Ethan,White,Northeast,Paid Social,2024-01-27,0
+421,Sofia,Lee,Northeast,Referral,2024-05-12,1
+422,Maria,Thomas,West,Direct,2024-08-20,0
+423,Harper,Thompson,South,Organic Search,2023-08-20,0
+424,Amelia,Garcia,South,Paid Social,2023-11-21,1
+425,Maria,Martinez,West,Email,2023-03-30,1
+426,Emily,Lee,South,Email,2024-05-28,1
+427,Daniel,Thomas,West,Organic Search,2024-04-23,1
+428,Harper,Miller,Midwest,Email,2023-11-17,0
+429,Isabella,Johnson,West,Direct,2023-01-20,1
+430,Scarlett,Brown,South,Direct,2023-11-14,0
+431,Michael,Thomas,West,Direct,2024-07-02,0
+432,Liam,Miller,Northeast,Paid Social,2024-08-15,0
+433,Oliver,White,Midwest,Paid Social,2024-04-06,1
+434,Oliver,Thompson,International,Organic Search,2024-06-08,0
+435,Maria,Martinez,Northeast,Organic Search,2023-10-02,0
+436,Liam,Taylor,West,Direct,2023-01-23,0
+437,Liam,Martinez,Midwest,Email,2024-01-31,0
+438,William,Thompson,South,Organic Search,2022-05-25,0
+439,Amelia,Taylor,Northeast,Direct,2023-12-08,1
+440,Emily,Martin,Midwest,Direct,2022-05-25,0
+441,William,Miller,Northeast,Direct,2024-04-10,0
+442,Daniel,Anderson,Midwest,Paid Social,2023-05-17,1
+443,Ella,Taylor,Northeast,Paid Social,2024-01-24,0
+444,Ella,Martin,Midwest,Organic Search,2024-08-30,1
+445,James,Jackson,International,Organic Search,2023-12-11,1
+446,Isabella,Garcia,Northeast,Organic Search,2024-10-06,0
+447,Oliver,Williams,Midwest,Organic Search,2023-07-14,1
+448,Ethan,Anderson,International,Organic Search,2023-09-08,0
+449,Michael,Brown,Midwest,Paid Social,2022-05-22,1
+450,Lucas,Martin,South,Organic Search,2022-12-18,1
+451,Michael,Jones,Northeast,Direct,2023-10-19,1
+452,Aisha,Taylor,West,Organic Search,2022-06-09,1
+453,Ethan,Jones,South,Paid Social,2022-07-26,1
+454,Benjamin,Thomas,Northeast,Email,2022-09-12,0
+455,Evelyn,Martin,Northeast,Organic Search,2023-10-02,0
+456,Mason,Moore,West,Organic Search,2022-07-11,1
+457,Oliver,Williams,South,Email,2023-01-20,1
+458,Alexander,Smith,Northeast,Email,2023-03-19,0
+459,Evelyn,Thompson,Northeast,Organic Search,2024-03-15,1
+460,Amelia,Moore,South,Email,2023-01-07,1
+461,James,Thomas,South,Paid Social,2024-03-31,0
+462,Charlotte,Thomas,West,Direct,2024-06-01,1
+463,James,Williams,West,Paid Social,2022-04-24,1
+464,Lucas,Anderson,West,Referral,2023-09-11,0
+465,Chen,White,South,Paid Social,2023-09-17,1
+466,Lucas,Miller,West,Organic Search,2022-05-03,0
+467,Ethan,Williams,West,Organic Search,2024-06-29,1
+468,Maria,Davis,South,Referral,2023-01-06,1
+469,Maria,Anderson,South,Paid Social,2024-08-03,0
+470,Michael,Jones,Northeast,Organic Search,2022-01-20,0
+471,Lucas,Martinez,West,Referral,2024-03-23,1
+472,Emily,Brown,West,Email,2023-02-22,0
+473,Lucas,Williams,West,Direct,2023-02-27,1
+474,Benjamin,Thompson,International,Email,2024-02-10,1
+475,Sofia,Martinez,South,Paid Social,2023-07-26,0
+476,Emma,Thompson,Midwest,Email,2022-06-29,1
+477,Amelia,Thomas,Midwest,Organic Search,2022-03-13,1
+478,Harper,Jackson,West,Referral,2022-02-24,1
+479,Oliver,Williams,West,Direct,2023-05-13,1
+480,Sofia,Davis,West,Email,2022-03-23,0
+481,Benjamin,Anderson,International,Referral,2022-04-18,0
+482,James,Thomas,South,Organic Search,2023-12-11,1
+483,Emma,Martin,Northeast,Organic Search,2024-08-25,1
+484,Emily,White,International,Referral,2022-10-31,0
+485,James,Davis,West,Organic Search,2023-09-29,1
+486,Elijah,Smith,Northeast,Email,2022-01-15,0
+487,Aisha,Miller,South,Email,2023-04-23,1
+488,Liam,Martinez,West,Paid Social,2022-04-04,1
+489,Charlotte,Thomas,International,Direct,2024-03-18,1
+490,Liam,Moore,Northeast,Paid Social,2024-02-25,1
+491,Emma,Anderson,Northeast,Paid Social,2022-07-23,1
+492,Elijah,Martin,South,Direct,2023-05-22,1
+493,Aisha,Jones,West,Organic Search,2024-06-27,1
+494,Harper,Thomas,South,Organic Search,2022-07-07,0
+495,Scarlett,Brown,West,Organic Search,2023-02-16,1
+496,Maria,Miller,Midwest,Organic Search,2024-07-26,0
+497,Mia,Moore,South,Organic Search,2023-01-21,1
+498,James,Moore,Northeast,Organic Search,2022-09-28,0
+499,Benjamin,Brown,Northeast,Paid Social,2022-05-28,0
+500,Liam,Miller,West,Organic Search,2022-12-12,0
+501,Chen,Martinez,South,Email,2024-09-28,0
+502,Ethan,Martin,West,Referral,2022-11-04,0
+503,Aisha,Johnson,West,Direct,2023-05-31,0
+504,Daniel,Moore,West,Referral,2023-11-04,1
+505,Noah,Garcia,South,Paid Social,2023-07-04,1
+506,Evelyn,Davis,South,Organic Search,2024-08-11,0
+507,Maria,Williams,South,Direct,2024-01-15,1
+508,Emma,White,West,Organic Search,2024-03-27,0
+509,Amelia,White,International,Email,2023-07-12,0
+510,William,Martinez,South,Paid Social,2023-05-15,1
+511,Maria,Lee,South,Organic Search,2023-03-13,1
+512,Aisha,Davis,Midwest,Referral,2022-09-05,0
+513,Alexander,Davis,West,Direct,2022-03-28,1
+514,Sofia,Davis,International,Paid Social,2022-09-27,1
+515,James,Thomas,Midwest,Email,2024-07-07,0
+516,Daniel,Lee,Northeast,Paid Social,2022-10-20,1
+517,Emma,Davis,West,Organic Search,2022-03-29,1
+518,Noah,Jones,South,Organic Search,2024-08-12,1
+519,Maria,Smith,West,Direct,2023-05-18,1
+520,Scarlett,Thompson,Northeast,Organic Search,2022-06-22,0
+521,William,Brown,International,Paid Social,2024-10-25,1
+522,Ella,Lee,South,Referral,2023-11-10,0
+523,Ella,Thomas,West,Referral,2024-08-11,1
+524,Emily,Anderson,Northeast,Organic Search,2023-04-22,1
+525,William,Johnson,Northeast,Referral,2024-06-08,1
+526,Emma,Brown,South,Direct,2024-08-07,0
+527,Mia,Taylor,West,Email,2023-01-05,1
+528,Ethan,Taylor,Midwest,Organic Search,2024-11-06,1
+529,Mia,Martinez,West,Organic Search,2022-04-16,0
+530,Emily,Jackson,Northeast,Organic Search,2023-11-12,0
+531,Mia,White,Midwest,Paid Social,2023-08-12,1
+532,Ethan,Davis,Midwest,Email,2024-06-16,1
+533,James,Taylor,West,Direct,2023-04-04,1
+534,Sofia,Williams,West,Organic Search,2023-08-07,1
+535,Evelyn,Lee,Midwest,Organic Search,2024-07-11,0
+536,Charlotte,Garcia,South,Email,2024-08-01,1
+537,Michael,White,South,Referral,2023-09-28,0
+538,Isabella,Davis,Northeast,Organic Search,2023-03-14,1
+539,Liam,Johnson,South,Paid Social,2024-02-02,1
+540,Ethan,Lee,South,Organic Search,2024-10-25,1
+541,Chen,Lee,West,Organic Search,2023-03-30,0
+542,Abigail,Martinez,South,Paid Social,2024-01-30,1
+543,Mia,Garcia,Northeast,Organic Search,2023-08-16,1
+544,Daniel,Martinez,West,Paid Social,2022-12-18,1
+545,Chen,Thomas,West,Email,2022-05-31,0
+546,Harper,Johnson,South,Email,2022-12-20,0
+547,Abigail,Lee,Midwest,Paid Social,2024-04-11,1
+548,Scarlett,Johnson,West,Organic Search,2023-09-06,1
+549,Evelyn,Jones,International,Direct,2024-11-18,1
+550,Noah,Miller,Midwest,Organic Search,2022-09-17,1
+551,Noah,Jones,South,Referral,2023-11-08,0
+552,Chen,Moore,West,Direct,2022-04-15,1
+553,Benjamin,Smith,Northeast,Direct,2024-03-18,0
+554,Aisha,Jackson,Northeast,Paid Social,2023-10-14,1
+555,Aisha,Brown,Northeast,Paid Social,2022-06-05,0
+556,Oliver,Moore,Midwest,Direct,2023-10-01,0
+557,Oliver,Moore,Northeast,Paid Social,2022-09-25,1
+558,William,Taylor,Northeast,Email,2022-03-02,0
+559,Mia,Smith,West,Paid Social,2023-02-22,1
+560,Scarlett,Brown,Midwest,Organic Search,2024-02-03,0
+561,Alexander,Taylor,West,Organic Search,2023-11-20,1
+562,Benjamin,Miller,South,Email,2022-10-19,0
+563,Scarlett,Thomas,South,Paid Social,2024-03-13,0
+564,Michael,Thompson,South,Organic Search,2023-04-29,1
+565,James,Garcia,Midwest,Paid Social,2024-06-02,1
+566,Maria,Martin,Midwest,Direct,2023-01-23,1
+567,Daniel,Martin,South,Organic Search,2023-07-27,1
+568,Emma,Thomas,Northeast,Organic Search,2022-02-17,1
+569,Mason,White,South,Referral,2024-01-08,1
+570,Isabella,Smith,West,Direct,2022-05-21,1
+571,Scarlett,Davis,West,Paid Social,2022-11-29,0
+572,Lucas,Smith,Northeast,Organic Search,2023-09-29,0
+573,Liam,Garcia,International,Email,2024-01-07,0
+574,Michael,Martinez,West,Organic Search,2023-04-20,1
+575,Noah,Martin,South,Organic Search,2023-01-27,1
+576,Aisha,Smith,South,Email,2024-06-26,1
+577,Harper,Anderson,Northeast,Direct,2023-08-05,1
+578,Ethan,Taylor,West,Organic Search,2023-03-06,0
+579,Isabella,Miller,West,Email,2024-10-09,1
+580,William,Taylor,Midwest,Direct,2024-07-21,0
+581,Oliver,Jackson,Northeast,Email,2023-04-05,1
+582,Daniel,Miller,Northeast,Paid Social,2024-06-07,1
+583,Ella,Lee,Northeast,Email,2024-09-18,0
+584,Daniel,White,Northeast,Paid Social,2022-09-22,1
+585,Emily,White,West,Organic Search,2023-02-06,0
+586,Ethan,Williams,West,Email,2023-06-06,1
+587,Ella,Taylor,West,Direct,2023-10-16,1
+588,Amelia,Johnson,Northeast,Paid Social,2022-07-02,0
+589,Amelia,Miller,Northeast,Referral,2022-04-21,1
+590,Charlotte,Johnson,Midwest,Paid Social,2023-04-09,0
+591,Charlotte,Martin,West,Referral,2023-06-17,1
+592,Amelia,Taylor,Midwest,Organic Search,2022-05-06,0
+593,Benjamin,Martinez,West,Email,2022-01-08,1
+594,Amelia,Williams,Midwest,Paid Social,2022-09-04,1
+595,Amelia,Moore,South,Paid Social,2023-10-29,1
+596,Elijah,Thompson,Northeast,Email,2022-01-22,1
+597,Emma,Thomas,Northeast,Email,2023-01-22,1
+598,Sofia,Williams,West,Paid Social,2023-04-21,0
+599,Evelyn,Thompson,South,Organic Search,2024-03-19,1
+600,Amelia,Thomas,Midwest,Referral,2023-06-17,0
+601,James,Davis,West,Direct,2023-09-19,1
+602,Mason,Thompson,International,Organic Search,2022-02-04,1
+603,William,Martinez,South,Email,2022-02-28,0
+604,Abigail,Brown,Northeast,Paid Social,2022-03-16,0
+605,Benjamin,Moore,West,Email,2023-10-10,1
+606,Michael,Smith,West,Email,2022-11-16,1
+607,Evelyn,Jones,Northeast,Email,2023-02-24,1
+608,Aisha,Anderson,Midwest,Paid Social,2024-08-17,1
+609,Alexander,Martinez,West,Organic Search,2022-11-07,0
+610,Isabella,Garcia,International,Paid Social,2023-09-29,1
+611,Elijah,Davis,South,Organic Search,2024-01-17,1
+612,Abigail,Lee,Northeast,Direct,2024-06-10,1
+613,Oliver,Davis,West,Paid Social,2022-06-07,1
+614,Aisha,Garcia,International,Organic Search,2022-03-19,0
+615,Elijah,Jackson,Midwest,Paid Social,2024-11-17,0
+616,James,Jones,West,Email,2022-03-13,0
+617,Evelyn,Martinez,West,Paid Social,2023-11-11,0
+618,Aisha,Moore,West,Direct,2022-10-12,1
+619,Ella,Jackson,South,Direct,2024-01-13,0
+620,Scarlett,Garcia,Midwest,Organic Search,2022-04-02,1
+621,Abigail,Martin,International,Paid Social,2024-06-02,1
+622,Scarlett,Jones,South,Paid Social,2022-02-14,1
+623,Maria,Williams,South,Direct,2023-11-16,1
+624,Lucas,Davis,South,Email,2024-11-19,0
+625,Michael,Brown,Northeast,Organic Search,2024-03-23,1
+626,Abigail,Moore,Northeast,Paid Social,2024-10-28,1
+627,Maria,Smith,Midwest,Direct,2024-08-10,0
+628,Scarlett,Garcia,West,Direct,2024-02-10,1
+629,Maria,Thompson,South,Organic Search,2023-03-09,1
+630,Chen,Martin,Northeast,Paid Social,2023-01-01,1
+631,Benjamin,Taylor,Northeast,Organic Search,2024-02-14,1
+632,William,Jackson,South,Email,2022-06-09,1
+633,Evelyn,Anderson,Northeast,Direct,2024-07-27,0
+634,Elijah,Thomas,Northeast,Email,2023-12-10,0
+635,Harper,Lee,Midwest,Direct,2023-05-31,0
+636,Alexander,Davis,South,Paid Social,2022-06-01,1
+637,Harper,Thompson,South,Email,2023-03-30,1
+638,Liam,Jackson,West,Direct,2024-02-04,1
+639,Noah,Martin,Northeast,Organic Search,2023-09-03,0
+640,Maria,Brown,West,Organic Search,2023-10-06,0
+641,Liam,Lee,South,Email,2024-02-23,1
+642,Daniel,Lee,Northeast,Paid Social,2023-11-04,0
+643,Sofia,Jones,Midwest,Direct,2024-06-17,1
+644,Lucas,Moore,Northeast,Email,2023-05-15,1
+645,Oliver,Moore,Northeast,Email,2023-01-21,0
+646,Liam,Jackson,International,Paid Social,2022-07-27,0
+647,Scarlett,Taylor,Midwest,Paid Social,2024-04-30,0
+648,Noah,Anderson,International,Email,2022-11-09,0
+649,Sofia,Thompson,International,Organic Search,2024-10-06,1
+650,Harper,Lee,Northeast,Email,2023-07-02,1
+651,Emily,White,International,Email,2024-11-13,1
+652,Aisha,Smith,Midwest,Direct,2024-03-23,1
+653,Alexander,Garcia,West,Organic Search,2023-02-19,0
+654,Michael,Anderson,Northeast,Organic Search,2022-04-07,1
+655,Aisha,White,Northeast,Paid Social,2023-12-05,0
+656,Lucas,Anderson,Northeast,Paid Social,2023-01-05,0
+657,Ella,Taylor,West,Paid Social,2023-10-10,0
+658,Evelyn,Martin,West,Email,2022-11-12,0
+659,Mia,White,International,Email,2024-10-03,0
+660,Isabella,Martin,West,Email,2022-10-28,1
+661,Emily,Thompson,Northeast,Organic Search,2022-09-27,1
+662,Liam,Garcia,West,Organic Search,2023-02-15,1
+663,Maria,Jones,West,Organic Search,2022-08-29,0
+664,Evelyn,Anderson,Northeast,Email,2024-08-29,1
+665,Lucas,Davis,Northeast,Paid Social,2023-05-09,0
+666,Charlotte,White,South,Email,2022-09-05,1
+667,Abigail,Taylor,West,Organic Search,2022-11-28,1
+668,Lucas,Lee,South,Referral,2024-08-18,0
+669,Aisha,Thomas,Midwest,Referral,2022-01-14,1
+670,Emma,Johnson,International,Email,2024-08-22,0
+671,William,Martinez,South,Direct,2022-06-26,1
+672,Lucas,Thompson,South,Direct,2023-08-06,1
+673,Elijah,Thompson,West,Direct,2022-10-27,1
+674,Harper,Smith,West,Referral,2024-04-15,0
+675,Scarlett,Jackson,West,Email,2022-11-28,0
+676,Ethan,Williams,West,Direct,2023-11-08,0
+677,Maria,Williams,West,Paid Social,2023-05-31,1
+678,Mason,Davis,West,Organic Search,2022-04-20,0
+679,Charlotte,Taylor,South,Paid Social,2023-09-21,1
+680,Emily,Williams,Northeast,Paid Social,2024-09-23,0
+681,Mia,Thompson,Northeast,Email,2022-04-23,1
+682,Isabella,Martin,Midwest,Organic Search,2022-05-15,1
+683,Harper,Davis,Midwest,Organic Search,2022-08-31,1
+684,Isabella,Jones,South,Email,2024-04-27,1
+685,Mia,Smith,Midwest,Referral,2024-10-03,1
+686,Mason,Moore,Northeast,Organic Search,2022-01-08,1
+687,Noah,Jackson,International,Organic Search,2023-06-19,0
+688,Emma,Martinez,Midwest,Organic Search,2022-10-13,1
+689,Scarlett,White,West,Email,2022-03-26,1
+690,Oliver,Brown,Northeast,Organic Search,2022-04-15,1
+691,Liam,Davis,Northeast,Referral,2023-07-09,1
+692,Amelia,Martin,Northeast,Direct,2023-05-09,1
+693,Mason,Thomas,Northeast,Email,2022-08-25,0
+694,Emma,Davis,International,Organic Search,2023-05-02,0
+695,Liam,Taylor,Northeast,Organic Search,2023-07-13,0
+696,Amelia,White,South,Paid Social,2023-04-20,1
+697,Scarlett,Jones,Northeast,Organic Search,2023-03-12,0
+698,Chen,Williams,West,Email,2024-08-31,0
+699,Mason,Moore,Midwest,Email,2024-06-22,0
+700,Harper,White,West,Organic Search,2023-02-09,1
+701,Alexander,Anderson,Midwest,Paid Social,2022-12-13,1
+702,Lucas,Smith,South,Organic Search,2023-07-20,0
+703,Abigail,Garcia,Midwest,Direct,2024-08-11,0
+704,Mason,Jones,West,Organic Search,2024-05-29,0
+705,Alexander,Lee,South,Paid Social,2022-12-06,1
+706,Noah,Thompson,West,Organic Search,2024-11-04,0
+707,Maria,Johnson,South,Paid Social,2023-12-08,0
+708,Ethan,Martinez,South,Email,2024-03-20,0
+709,William,Moore,West,Paid Social,2022-09-28,1
+710,Oliver,Moore,Northeast,Direct,2024-03-13,0
+711,Amelia,Lee,West,Paid Social,2023-06-20,0
+712,Sofia,Davis,West,Direct,2023-11-15,1
+713,Sofia,Thomas,Northeast,Organic Search,2022-10-18,0
+714,Ella,Taylor,Midwest,Email,2023-10-07,0
+715,Mason,Garcia,South,Paid Social,2022-11-24,0
+716,Mason,Garcia,South,Organic Search,2022-07-18,1
+717,Maria,Garcia,South,Direct,2022-08-17,1
+718,Mason,Smith,West,Referral,2024-07-20,0
+719,Noah,Martin,Northeast,Direct,2022-05-14,0
+720,Daniel,Jackson,South,Paid Social,2022-12-07,0
+721,Evelyn,Thompson,Midwest,Direct,2022-10-10,1
+722,Evelyn,Williams,Northeast,Organic Search,2023-12-06,1
+723,Lucas,Thompson,South,Organic Search,2022-11-11,0
+724,Amelia,Johnson,Midwest,Email,2022-10-03,0
+725,Amelia,Jones,Northeast,Email,2022-05-25,0
+726,Ethan,Jackson,Northeast,Organic Search,2024-11-20,1
+727,Charlotte,Davis,South,Organic Search,2024-04-03,0
+728,Mason,Brown,South,Email,2023-06-29,1
+729,Isabella,White,West,Email,2022-05-11,1
+730,Mason,Thompson,West,Email,2022-01-12,1
+731,Charlotte,Thomas,West,Email,2023-05-06,1
+732,Scarlett,White,South,Paid Social,2023-02-10,1
+733,William,Miller,South,Organic Search,2024-11-23,1
+734,Harper,White,Midwest,Paid Social,2023-07-30,1
+735,Emily,Jones,International,Paid Social,2023-09-11,0
+736,Ella,Garcia,Northeast,Email,2023-11-25,1
+737,Evelyn,Johnson,South,Email,2024-05-05,1
+738,Daniel,Jones,International,Organic Search,2022-05-22,1
+739,Emma,Thomas,Northeast,Organic Search,2023-02-13,1
+740,Evelyn,Thompson,West,Paid Social,2023-09-15,1
+741,Ethan,Lee,International,Organic Search,2022-09-30,1
+742,Isabella,Miller,West,Email,2024-03-15,1
+743,Evelyn,Garcia,Northeast,Paid Social,2022-12-26,0
+744,Chen,Martinez,South,Email,2022-09-02,0
+745,Noah,Thompson,South,Paid Social,2024-06-29,1
+746,Isabella,White,Northeast,Direct,2024-05-03,0
+747,Emma,Miller,South,Referral,2023-03-06,1
+748,Charlotte,Thompson,South,Organic Search,2022-09-29,1
+749,Ella,Thompson,West,Organic Search,2022-07-01,0
+750,Oliver,Martin,Midwest,Direct,2024-06-12,0
+751,Alexander,Martin,Northeast,Email,2023-06-12,0
+752,Aisha,Martinez,Midwest,Direct,2024-01-19,1
+753,Michael,Davis,Northeast,Referral,2024-11-17,0
+754,James,Martinez,South,Paid Social,2024-04-12,1
+755,Chen,White,West,Email,2023-06-16,0
+756,Oliver,Garcia,South,Paid Social,2024-06-10,0
+757,Emily,Miller,Northeast,Direct,2024-02-15,1
+758,Noah,Davis,West,Organic Search,2022-12-23,0
+759,Chen,Lee,South,Email,2022-07-06,0
+760,Scarlett,Lee,Midwest,Paid Social,2022-03-07,1
+761,Scarlett,Martinez,South,Direct,2024-06-11,1
+762,William,Davis,International,Direct,2023-03-12,0
+763,Amelia,White,West,Paid Social,2023-10-20,1
+764,Benjamin,Brown,South,Direct,2022-09-29,0
+765,Abigail,Miller,South,Email,2022-01-19,1
+766,Sofia,White,West,Paid Social,2023-02-08,1
+767,Mia,Garcia,West,Referral,2023-06-17,1
+768,Mia,Moore,West,Email,2023-08-02,1
+769,Abigail,Davis,West,Organic Search,2024-06-13,0
+770,Charlotte,Moore,Northeast,Direct,2024-05-12,1
+771,Ella,Smith,Midwest,Email,2024-01-05,1
+772,Lucas,White,South,Referral,2024-09-06,0
+773,Scarlett,Johnson,Midwest,Organic Search,2024-05-23,1
+774,Amelia,Brown,Northeast,Organic Search,2023-01-31,1
+775,Harper,Martinez,South,Paid Social,2024-05-20,1
+776,Evelyn,Miller,South,Paid Social,2024-11-21,1
+777,Mia,Taylor,Northeast,Paid Social,2023-03-19,0
+778,William,Anderson,South,Email,2022-05-02,1
+779,Ella,Taylor,International,Direct,2024-09-22,1
+780,Chen,Garcia,Northeast,Paid Social,2022-04-21,1
+781,Evelyn,Moore,South,Email,2023-02-20,1
+782,Emily,Thompson,South,Direct,2023-07-19,0
+783,Liam,Davis,South,Organic Search,2022-02-05,0
+784,Noah,Garcia,International,Email,2022-05-05,1
+785,Harper,Johnson,West,Referral,2024-01-06,1
+786,Aisha,Martinez,South,Email,2022-05-10,0
+787,Isabella,Davis,West,Referral,2023-08-29,1
+788,Lucas,Garcia,South,Email,2022-07-23,1
+789,Scarlett,Lee,Northeast,Direct,2023-05-21,1
+790,Benjamin,Jones,Midwest,Referral,2024-05-02,0
+791,Benjamin,Jackson,Northeast,Organic Search,2024-07-17,1
+792,Amelia,White,Northeast,Organic Search,2023-06-24,1
+793,Oliver,Jones,West,Organic Search,2023-10-03,1
+794,Mia,Anderson,West,Direct,2022-07-31,1
+795,Isabella,Smith,West,Referral,2024-01-12,0
+796,Harper,Thomas,Midwest,Paid Social,2022-01-12,1
+797,Sofia,Moore,Midwest,Paid Social,2023-01-24,0
+798,Emma,Thompson,West,Organic Search,2024-08-29,0
+799,Oliver,Anderson,International,Direct,2024-11-29,0
+800,Scarlett,Williams,Northeast,Organic Search,2022-10-20,1
+801,Benjamin,Martinez,South,Email,2024-08-17,0
+802,Maria,White,South,Organic Search,2022-08-25,1
+803,Michael,Martin,International,Organic Search,2022-07-14,0
+804,Noah,Taylor,West,Organic Search,2024-02-06,1
+805,Benjamin,Johnson,Midwest,Paid Social,2023-07-31,1
+806,Oliver,Moore,Midwest,Referral,2022-03-29,1
+807,Daniel,Moore,South,Organic Search,2023-01-24,0
+808,William,Martin,West,Email,2023-01-22,1
+809,Lucas,Miller,International,Organic Search,2022-05-26,1
+810,Sofia,Johnson,Northeast,Organic Search,2023-05-17,0
+811,Ethan,Anderson,Northeast,Organic Search,2024-01-18,1
+812,Aisha,Davis,Midwest,Direct,2022-12-05,0
+813,Mason,Brown,South,Organic Search,2023-03-05,1
+814,Ella,Lee,West,Referral,2024-06-21,0
+815,Sofia,Lee,West,Email,2023-01-22,1
+816,Maria,Johnson,Northeast,Referral,2024-08-29,1
+817,Liam,Lee,West,Paid Social,2022-06-16,1
+818,Ella,Martin,International,Email,2023-06-24,0
+819,Oliver,Johnson,West,Paid Social,2022-07-29,1
+820,Noah,Garcia,South,Organic Search,2024-02-01,1
+821,Scarlett,White,South,Paid Social,2024-07-19,1
+822,Harper,Thomas,Northeast,Paid Social,2023-02-14,1
+823,James,Thomas,Midwest,Paid Social,2022-10-16,0
+824,Harper,Moore,West,Email,2024-10-19,1
+825,Evelyn,Anderson,Northeast,Email,2022-08-28,1
+826,Abigail,Williams,Northeast,Organic Search,2024-03-23,1
+827,Noah,Brown,International,Organic Search,2022-02-18,1
+828,Abigail,Lee,West,Paid Social,2023-08-27,1
+829,Emma,Williams,Northeast,Organic Search,2023-07-24,1
+830,Benjamin,Johnson,International,Email,2022-05-05,1
+831,Ella,Johnson,Northeast,Direct,2023-07-28,0
+832,Daniel,Anderson,West,Organic Search,2022-04-20,1
+833,Emily,Davis,West,Paid Social,2022-06-07,1
+834,Mason,Garcia,West,Paid Social,2023-01-22,1
+835,Mason,Thomas,Northeast,Email,2024-09-19,0
+836,Sofia,Garcia,Northeast,Paid Social,2022-06-11,1
+837,Evelyn,Martin,South,Email,2024-04-09,0
+838,Scarlett,Thomas,International,Paid Social,2023-05-20,1
+839,Evelyn,Davis,Northeast,Direct,2023-05-18,1
+840,Mia,Martin,West,Email,2023-01-30,1
+841,Evelyn,Smith,South,Email,2023-03-18,1
+842,Emma,Miller,International,Organic Search,2023-04-12,0
+843,Harper,Thompson,West,Direct,2023-03-05,1
+844,Benjamin,Thomas,International,Organic Search,2022-02-28,1
+845,Emma,Martinez,West,Direct,2023-01-24,0
+846,Emily,Williams,West,Paid Social,2022-12-04,0
+847,Daniel,Brown,Midwest,Organic Search,2024-06-14,1
+848,William,Williams,South,Email,2024-06-14,0
+849,Charlotte,Brown,International,Organic Search,2023-11-06,0
+850,James,Moore,West,Email,2024-07-24,1
+851,Liam,Taylor,South,Organic Search,2024-05-27,1
+852,Benjamin,Thompson,West,Organic Search,2023-09-03,1
+853,Liam,Taylor,South,Email,2022-08-18,1
+854,Oliver,Williams,Northeast,Organic Search,2023-09-13,1
+855,Amelia,White,South,Email,2022-07-29,1
+856,Evelyn,Thompson,South,Paid Social,2024-05-21,1
+857,Abigail,Williams,West,Email,2023-05-18,1
+858,Elijah,Thomas,South,Paid Social,2022-10-23,1
+859,Evelyn,Martin,West,Organic Search,2023-06-28,0
+860,Noah,Thomas,South,Referral,2022-12-29,1
+861,Emma,Jones,Northeast,Organic Search,2022-03-26,0
+862,Isabella,Martin,Midwest,Organic Search,2022-06-22,1
+863,Noah,White,South,Email,2022-11-26,1
+864,Michael,Smith,West,Paid Social,2022-08-08,1
+865,Sofia,Johnson,International,Paid Social,2023-02-01,1
+866,Benjamin,Smith,Midwest,Email,2022-03-24,1
+867,Mia,Brown,Northeast,Email,2024-10-22,1
+868,William,Thompson,Midwest,Email,2022-12-26,0
+869,Harper,Williams,West,Organic Search,2024-07-16,1
+870,Maria,Davis,South,Paid Social,2022-02-03,0
+871,James,Thomas,South,Paid Social,2022-09-01,0
+872,Oliver,Johnson,South,Organic Search,2024-02-18,0
+873,Harper,Martinez,Midwest,Direct,2022-02-15,1
+874,Chen,Moore,South,Paid Social,2022-08-02,1
+875,Charlotte,Davis,Northeast,Direct,2022-12-20,1
+876,Elijah,Martin,South,Organic Search,2024-07-29,1
+877,Abigail,Miller,West,Organic Search,2024-04-20,0
+878,Liam,Jackson,South,Email,2024-03-24,0
+879,Sofia,Taylor,International,Organic Search,2024-05-27,1
+880,Elijah,Jones,Northeast,Email,2022-10-14,0
+881,Charlotte,Anderson,Midwest,Direct,2023-10-06,1
+882,Liam,Miller,International,Direct,2023-03-02,1
+883,Evelyn,Martinez,West,Email,2024-08-08,0
+884,Abigail,Smith,Northeast,Paid Social,2022-12-25,1
+885,Scarlett,Lee,Northeast,Paid Social,2024-02-20,0
+886,Amelia,Jones,South,Direct,2024-02-03,1
+887,Oliver,Jackson,West,Paid Social,2022-01-24,1
+888,Chen,Garcia,Northeast,Organic Search,2022-11-14,0
+889,Michael,Taylor,International,Direct,2024-02-01,0
+890,Evelyn,Moore,Midwest,Paid Social,2022-03-06,0
+891,Evelyn,White,South,Referral,2024-06-07,1
+892,Aisha,Martin,Midwest,Email,2024-03-19,1
+893,Lucas,White,Midwest,Direct,2023-01-17,1
+894,Alexander,Johnson,Northeast,Paid Social,2024-03-12,1
+895,Benjamin,Garcia,South,Direct,2023-03-21,1
+896,Liam,Martin,Northeast,Organic Search,2024-03-14,0
+897,Sofia,White,South,Email,2022-06-25,1
+898,Benjamin,Miller,South,Paid Social,2022-10-05,0
+899,Michael,Garcia,West,Organic Search,2024-10-04,0
+900,Ethan,Thomas,West,Organic Search,2023-11-30,1
+901,Evelyn,Garcia,Northeast,Email,2024-03-05,1
+902,Mason,Jones,South,Email,2023-06-05,1
+903,Charlotte,Anderson,West,Email,2022-03-21,1
+904,Sofia,Brown,Midwest,Paid Social,2024-08-31,0
+905,James,Martin,International,Organic Search,2023-01-29,1
+906,Amelia,Davis,South,Direct,2024-08-02,1
+907,Chen,Smith,Northeast,Paid Social,2023-11-18,1
+908,Daniel,Miller,Northeast,Email,2024-05-16,1
+909,Liam,Johnson,West,Email,2022-02-27,0
+910,Maria,Brown,Midwest,Organic Search,2022-05-17,1
+911,Abigail,White,West,Email,2024-08-07,1
+912,Chen,Anderson,South,Paid Social,2022-02-25,1
+913,Daniel,White,Midwest,Direct,2023-10-26,1
+914,Elijah,Thompson,South,Organic Search,2023-03-03,1
+915,Aisha,Thompson,West,Organic Search,2022-04-01,0
+916,Charlotte,Taylor,South,Email,2023-03-23,1
+917,Evelyn,Lee,Northeast,Email,2022-07-21,1
+918,Evelyn,Davis,Northeast,Paid Social,2022-10-07,0
+919,Benjamin,Brown,International,Organic Search,2022-02-07,0
+920,Charlotte,Johnson,West,Email,2023-10-07,1
+921,Ethan,Miller,Northeast,Email,2022-01-18,0
+922,Lucas,White,West,Organic Search,2023-04-12,1
+923,William,Smith,West,Email,2023-06-15,0
+924,Amelia,Lee,West,Direct,2024-11-10,0
+925,Benjamin,White,Northeast,Paid Social,2024-09-01,0
+926,Daniel,Thompson,South,Direct,2022-03-29,1
+927,James,Miller,Northeast,Organic Search,2024-04-12,1
+928,Chen,Jones,South,Direct,2023-07-04,1
+929,Harper,Garcia,West,Referral,2024-08-31,1
+930,Michael,Taylor,South,Paid Social,2023-04-24,0
+931,Mia,Martin,West,Organic Search,2023-01-05,0
+932,Aisha,Thomas,South,Paid Social,2022-09-29,0
+933,Lucas,Smith,Midwest,Direct,2023-11-21,0
+934,Amelia,Thompson,International,Organic Search,2023-06-13,1
+935,Daniel,Thompson,South,Email,2022-06-02,0
+936,William,Thompson,West,Email,2023-12-15,1
+937,Scarlett,Williams,South,Organic Search,2024-07-12,1
+938,Emily,Anderson,Midwest,Organic Search,2024-10-20,1
+939,Elijah,Miller,Midwest,Email,2022-11-22,1
+940,Abigail,Brown,West,Organic Search,2023-11-17,1
+941,Harper,Thompson,West,Organic Search,2024-08-25,1
+942,Liam,Anderson,Northeast,Paid Social,2023-02-26,1
+943,Harper,Martin,West,Organic Search,2023-06-11,1
+944,Aisha,Moore,West,Direct,2022-03-20,1
+945,Mason,Martin,South,Organic Search,2024-07-15,0
+946,Ella,White,South,Direct,2024-11-08,1
+947,Liam,Williams,International,Email,2024-06-01,0
+948,Isabella,Martin,International,Paid Social,2023-12-09,1
+949,Oliver,Thomas,International,Organic Search,2024-08-16,1
+950,Benjamin,Lee,Northeast,Email,2023-05-20,1
+951,Scarlett,Garcia,South,Paid Social,2023-12-18,1
+952,Aisha,Moore,South,Paid Social,2024-02-29,0
+953,Chen,Anderson,Midwest,Organic Search,2024-10-05,1
+954,Emma,White,South,Paid Social,2024-08-22,1
+955,Daniel,Jackson,South,Organic Search,2022-11-20,0
+956,Michael,Davis,South,Email,2024-04-25,1
+957,Daniel,Lee,Northeast,Email,2024-06-10,1
+958,Daniel,Martin,Northeast,Organic Search,2022-06-01,1
+959,Abigail,Moore,International,Organic Search,2022-06-18,1
+960,Daniel,Jones,Northeast,Organic Search,2022-12-05,0
+961,Alexander,Jones,International,Email,2022-01-01,0
+962,Mason,Martin,South,Organic Search,2024-08-14,1
+963,Ella,Anderson,Northeast,Organic Search,2024-06-04,0
+964,Chen,Smith,International,Email,2023-06-19,0
+965,Maria,Thomas,South,Direct,2023-04-02,0
+966,Daniel,Thomas,International,Organic Search,2024-05-19,1
+967,Michael,Moore,South,Organic Search,2023-11-02,0
+968,Harper,Miller,Northeast,Paid Social,2023-11-08,0
+969,Daniel,Thomas,South,Organic Search,2023-08-21,0
+970,Liam,Jones,West,Referral,2024-11-06,1
+971,Abigail,Jackson,Northeast,Organic Search,2024-01-27,0
+972,Scarlett,Martin,West,Organic Search,2023-10-09,0
+973,Sofia,Martin,Northeast,Referral,2024-08-26,1
+974,Emma,Garcia,Northeast,Paid Social,2023-07-06,1
+975,Michael,Thompson,West,Paid Social,2023-01-03,1
+976,Maria,Lee,International,Paid Social,2022-02-21,0
+977,Liam,Thompson,West,Paid Social,2022-05-05,0
+978,Lucas,Williams,International,Email,2023-12-24,1
+979,Emily,Williams,Northeast,Organic Search,2024-09-06,0
+980,Maria,Taylor,Northeast,Paid Social,2024-08-10,1
+981,Mason,Taylor,West,Paid Social,2023-12-30,1
+982,Sofia,Johnson,International,Email,2023-03-26,0
+983,Oliver,Johnson,Northeast,Organic Search,2024-05-25,0
+984,Isabella,Smith,Northeast,Paid Social,2024-10-16,1
+985,Oliver,Jones,West,Paid Social,2023-03-08,0
+986,Evelyn,Garcia,West,Organic Search,2022-06-23,0
+987,Ella,Garcia,Northeast,Email,2023-07-29,1
+988,Scarlett,Johnson,Northeast,Paid Social,2024-03-30,1
+989,Daniel,Lee,West,Organic Search,2022-08-28,0
+990,Benjamin,Garcia,South,Paid Social,2024-10-23,1
+991,Oliver,Brown,Northeast,Organic Search,2024-09-24,1
+992,Emily,White,South,Paid Social,2024-01-10,1
+993,Liam,Thompson,Northeast,Paid Social,2023-02-12,0
+994,William,Taylor,West,Referral,2023-11-29,0
+995,Ethan,Thomas,Northeast,Organic Search,2024-04-05,0
+996,Elijah,Martinez,South,Direct,2023-02-28,1
+997,Benjamin,Davis,West,Email,2023-08-31,0
+998,Abigail,Garcia,Northeast,Organic Search,2023-06-09,1
+999,James,Jackson,West,Organic Search,2022-04-16,1
+1000,Emily,Anderson,West,Paid Social,2022-12-07,1
+1001,Evelyn,Miller,West,Email,2022-03-30,0
+1002,Chen,Jones,Northeast,Email,2022-07-06,1
+1003,Aisha,Garcia,Midwest,Email,2022-10-15,1
+1004,Benjamin,Martinez,South,Referral,2024-09-19,0
+1005,Oliver,Garcia,Northeast,Email,2023-05-18,0
+1006,Elijah,Johnson,West,Organic Search,2023-08-27,1
+1007,Amelia,Miller,Midwest,Organic Search,2022-04-18,0
+1008,Harper,Jackson,West,Paid Social,2022-08-12,1
+1009,Aisha,Johnson,Northeast,Direct,2023-02-07,1
+1010,James,Lee,Northeast,Organic Search,2023-11-24,1
+1011,William,Martinez,Northeast,Referral,2024-10-29,1
+1012,Lucas,Lee,South,Paid Social,2022-01-06,1
+1013,Harper,Davis,South,Email,2022-04-19,1
+1014,Aisha,White,International,Direct,2024-01-19,0
+1015,Maria,Williams,South,Email,2023-09-15,1
+1016,Alexander,Anderson,Midwest,Organic Search,2023-12-16,0
+1017,Abigail,Miller,West,Organic Search,2023-08-20,1
+1018,Amelia,Williams,South,Organic Search,2023-07-13,0
+1019,Noah,Smith,South,Organic Search,2022-02-25,0
+1020,Ella,White,Northeast,Paid Social,2022-04-08,0
+1021,James,Johnson,South,Referral,2023-11-29,1
+1022,Aisha,Miller,South,Email,2023-09-22,0
+1023,Scarlett,White,Northeast,Paid Social,2024-11-19,1
+1024,Emily,Jones,Northeast,Referral,2022-02-27,1
+1025,Maria,Davis,West,Direct,2024-08-18,0
+1026,Isabella,Brown,West,Organic Search,2022-03-19,1
+1027,Aisha,Lee,West,Paid Social,2022-06-15,1
+1028,Charlotte,Taylor,Northeast,Organic Search,2022-11-11,0
+1029,Aisha,White,International,Email,2023-05-19,1
+1030,Mason,Garcia,Midwest,Email,2022-03-12,1
+1031,Sofia,Thomas,West,Organic Search,2023-10-07,1
+1032,Liam,Brown,South,Referral,2022-03-05,0
+1033,James,Lee,Northeast,Paid Social,2022-09-03,1
+1034,Mason,Anderson,West,Referral,2024-10-09,1
+1035,Noah,Jones,Midwest,Email,2022-07-17,0
+1036,Evelyn,Johnson,South,Paid Social,2022-09-29,1
+1037,Ethan,Anderson,Northeast,Email,2022-05-17,1
+1038,Lucas,Brown,West,Organic Search,2022-07-02,0
+1039,Emma,Martin,Midwest,Referral,2024-02-28,0
+1040,Aisha,Jones,Northeast,Organic Search,2022-10-28,0
+1041,Sofia,Johnson,International,Paid Social,2022-10-01,1
+1042,Elijah,Martin,South,Organic Search,2023-01-26,1
+1043,Sofia,Smith,Northeast,Referral,2022-10-01,1
+1044,Mason,Taylor,West,Direct,2023-11-23,1
+1045,Alexander,Brown,Northeast,Direct,2022-12-24,1
+1046,William,Davis,West,Email,2022-11-07,1
+1047,Liam,Miller,Northeast,Organic Search,2023-11-09,0
+1048,Benjamin,Miller,South,Paid Social,2022-07-31,0
+1049,Maria,Johnson,International,Organic Search,2022-07-17,1
+1050,Sofia,Taylor,West,Paid Social,2023-10-12,1
+1051,Evelyn,Garcia,South,Organic Search,2024-09-18,1
+1052,Scarlett,Thompson,Northeast,Organic Search,2023-10-02,1
+1053,Oliver,Smith,International,Paid Social,2023-12-20,0
+1054,Charlotte,Davis,Northeast,Organic Search,2023-05-24,0
+1055,James,Jackson,Northeast,Organic Search,2024-06-10,0
+1056,Maria,Jackson,West,Paid Social,2024-02-23,1
+1057,Benjamin,Lee,South,Email,2022-06-02,1
+1058,Noah,Jones,Northeast,Organic Search,2023-09-24,1
+1059,Amelia,Anderson,West,Referral,2022-01-25,1
+1060,James,Martin,South,Paid Social,2024-06-25,1
+1061,Ella,Thomas,West,Email,2022-10-15,0
+1062,Chen,Moore,Northeast,Organic Search,2024-09-01,0
+1063,Alexander,Martinez,South,Organic Search,2023-10-24,0
+1064,Ella,Williams,Northeast,Paid Social,2022-11-18,0
+1065,Abigail,Thomas,South,Referral,2024-03-10,0
+1066,Maria,Thomas,West,Paid Social,2024-08-19,1
+1067,Michael,Miller,Northeast,Email,2024-05-21,1
+1068,Amelia,Miller,South,Paid Social,2024-10-05,0
+1069,Lucas,Jackson,Midwest,Organic Search,2023-02-20,1
+1070,Lucas,Thompson,West,Organic Search,2024-01-26,0
+1071,Isabella,Martin,South,Paid Social,2024-04-07,0
+1072,Noah,Martin,Midwest,Referral,2022-04-12,1
+1073,Aisha,Garcia,South,Organic Search,2022-04-30,1
+1074,Lucas,Smith,Northeast,Paid Social,2022-11-14,1
+1075,Amelia,Thomas,International,Paid Social,2022-07-25,1
+1076,Chen,Smith,Northeast,Organic Search,2022-10-21,0
+1077,Elijah,Jackson,West,Referral,2024-09-28,1
+1078,Mason,Thompson,Northeast,Email,2024-01-26,0
+1079,Ella,Anderson,South,Organic Search,2022-07-24,1
+1080,Alexander,Johnson,West,Paid Social,2023-03-24,1
+1081,Sofia,White,South,Referral,2024-08-19,1
+1082,Ella,Jones,International,Direct,2024-11-01,1
+1083,Liam,Martin,West,Referral,2024-06-11,1
+1084,Abigail,Taylor,West,Paid Social,2022-02-23,0
+1085,Harper,Anderson,West,Paid Social,2022-09-10,1
+1086,Benjamin,Taylor,West,Referral,2022-08-14,1
+1087,Elijah,Anderson,International,Paid Social,2024-02-28,1
+1088,Abigail,Jones,South,Referral,2024-06-10,0
+1089,Michael,Brown,Northeast,Referral,2023-06-11,0
+1090,Aisha,Anderson,International,Organic Search,2024-05-05,1
+1091,Chen,Taylor,Northeast,Organic Search,2023-07-10,1
+1092,Ella,Martinez,Northeast,Paid Social,2022-12-12,1
+1093,Abigail,Williams,West,Direct,2024-11-17,0
+1094,Evelyn,Thompson,South,Paid Social,2024-07-25,0
+1095,Michael,Jackson,International,Paid Social,2022-08-18,1
+1096,Isabella,Martin,South,Organic Search,2023-06-30,0
+1097,Emily,Jackson,West,Email,2023-11-22,0
+1098,Emily,Jackson,South,Direct,2023-10-21,1
+1099,Isabella,Lee,Northeast,Organic Search,2022-11-19,0
+1100,Alexander,Moore,South,Organic Search,2024-07-06,1
+1101,Sofia,White,South,Direct,2023-10-06,1
+1102,Sofia,Moore,Northeast,Direct,2022-11-06,1
+1103,Daniel,Anderson,South,Direct,2023-04-15,1
+1104,Liam,Martinez,Northeast,Organic Search,2022-01-04,1
+1105,Ethan,Anderson,Northeast,Email,2022-07-12,1
+1106,James,Brown,South,Email,2023-01-16,0
+1107,Emily,Thomas,South,Referral,2024-07-19,1
+1108,Abigail,Lee,Northeast,Direct,2024-09-02,0
+1109,James,Martinez,Midwest,Paid Social,2024-06-12,1
+1110,Mia,Garcia,West,Organic Search,2022-07-30,1
+1111,Maria,Anderson,South,Email,2023-07-08,1
+1112,Alexander,Garcia,Northeast,Organic Search,2022-10-29,0
+1113,Scarlett,Taylor,Northeast,Organic Search,2023-05-17,0
+1114,Michael,Thomas,Northeast,Organic Search,2024-11-30,1
+1115,Liam,Thompson,Northeast,Direct,2022-01-21,1
+1116,Aisha,Miller,Midwest,Paid Social,2022-09-11,1
+1117,Evelyn,Thompson,West,Organic Search,2024-05-17,0
+1118,Charlotte,Martin,Northeast,Email,2022-06-27,0
+1119,Amelia,Thomas,West,Organic Search,2022-01-27,1
+1120,Lucas,Taylor,South,Direct,2024-07-17,1
+1121,Emma,Jones,South,Email,2022-07-04,0
+1122,Noah,Jones,West,Organic Search,2022-07-14,0
+1123,Chen,Smith,South,Email,2022-06-23,0
+1124,Maria,Thompson,Midwest,Organic Search,2022-06-17,1
+1125,Chen,Anderson,South,Direct,2022-03-09,0
+1126,Noah,Miller,Midwest,Email,2024-07-23,1
+1127,Mason,Thomas,South,Organic Search,2023-03-07,1
+1128,Emma,Thompson,Midwest,Email,2024-08-10,1
+1129,Lucas,Miller,West,Paid Social,2022-01-22,0
+1130,James,Brown,International,Organic Search,2024-04-14,0
+1131,Mia,Garcia,International,Direct,2024-01-08,1
+1132,William,Jackson,International,Organic Search,2023-07-06,1
+1133,Aisha,Martin,West,Organic Search,2023-05-04,1
+1134,Harper,Johnson,West,Email,2023-03-24,1
+1135,Evelyn,Anderson,South,Paid Social,2023-12-11,0
+1136,Isabella,Jackson,Midwest,Organic Search,2023-09-25,1
+1137,Abigail,Thomas,West,Direct,2024-01-09,1
+1138,William,Martin,International,Paid Social,2022-06-13,1
+1139,William,Brown,Northeast,Organic Search,2023-09-06,0
+1140,Noah,Taylor,Midwest,Organic Search,2023-07-20,1
+1141,Daniel,Jackson,Midwest,Paid Social,2022-12-28,0
+1142,Mason,Martinez,West,Email,2024-06-22,0
+1143,Amelia,Moore,Midwest,Referral,2023-07-08,0
+1144,Aisha,Brown,South,Organic Search,2023-12-08,1
+1145,James,Brown,South,Email,2022-07-29,0
+1146,Sofia,Moore,Midwest,Paid Social,2022-02-11,0
+1147,Aisha,Williams,South,Organic Search,2024-08-26,0
+1148,Noah,Anderson,South,Paid Social,2023-12-25,0
+1149,Ella,White,South,Organic Search,2023-06-18,1
+1150,Aisha,Moore,International,Organic Search,2023-10-31,1
+1151,Maria,Garcia,Midwest,Paid Social,2022-02-25,1
+1152,Amelia,Jackson,Midwest,Organic Search,2022-09-12,1
+1153,Mason,Lee,Northeast,Paid Social,2022-06-19,0
+1154,Harper,Garcia,Northeast,Paid Social,2024-01-10,1
+1155,Evelyn,Thomas,South,Paid Social,2023-08-10,0
+1156,Maria,Jones,South,Organic Search,2024-07-06,0
+1157,Alexander,Taylor,South,Email,2022-02-11,1
+1158,Mia,Johnson,South,Referral,2023-10-02,0
+1159,Chen,Williams,West,Email,2024-07-09,0
+1160,Elijah,Johnson,West,Organic Search,2024-04-16,1
+1161,Oliver,Smith,Midwest,Paid Social,2023-10-17,0
+1162,Mason,Moore,Northeast,Referral,2023-08-10,1
+1163,Noah,Taylor,West,Paid Social,2024-11-14,1
+1164,Evelyn,Anderson,Midwest,Email,2022-09-16,1
+1165,Daniel,White,South,Paid Social,2022-04-28,1
+1166,William,Davis,West,Organic Search,2024-06-09,0
+1167,Aisha,Taylor,International,Email,2024-06-17,1
+1168,Noah,Thomas,Northeast,Paid Social,2023-10-26,0
+1169,Charlotte,White,Northeast,Organic Search,2023-04-11,1
+1170,Benjamin,White,South,Organic Search,2024-03-11,1
+1171,Mason,Lee,West,Email,2022-10-17,1
+1172,Oliver,White,International,Email,2023-12-27,0
+1173,Emily,Johnson,Midwest,Direct,2024-05-29,1
+1174,Emily,Anderson,South,Organic Search,2022-08-22,0
+1175,Ethan,Miller,South,Direct,2022-04-11,0
+1176,Oliver,Davis,West,Organic Search,2022-09-07,1
+1177,Ella,Anderson,West,Organic Search,2023-01-17,1
+1178,Maria,Miller,Northeast,Paid Social,2024-10-01,1
+1179,Abigail,White,West,Organic Search,2023-03-08,1
+1180,Ella,Smith,Midwest,Referral,2024-01-25,1
+1181,Scarlett,Williams,Midwest,Organic Search,2023-04-08,0
+1182,Chen,Moore,South,Paid Social,2024-10-18,0
+1183,Mason,Thompson,Northeast,Organic Search,2022-06-23,0
+1184,Oliver,Lee,South,Direct,2024-03-26,0
+1185,Elijah,Moore,West,Organic Search,2023-05-02,0
+1186,Liam,Brown,Northeast,Referral,2022-12-05,1
+1187,Scarlett,Johnson,International,Paid Social,2023-01-31,1
+1188,Harper,Jackson,South,Referral,2023-05-07,1
+1189,Mia,Lee,West,Organic Search,2022-08-14,0
+1190,Maria,Johnson,Midwest,Organic Search,2024-07-30,0
+1191,William,Anderson,Midwest,Organic Search,2024-05-08,0
+1192,Aisha,White,Northeast,Direct,2024-11-30,0
+1193,Oliver,Anderson,Midwest,Paid Social,2023-09-03,1
+1194,Scarlett,Garcia,Midwest,Organic Search,2022-11-23,0
+1195,Charlotte,Johnson,Northeast,Direct,2024-09-28,1
+1196,Amelia,Jackson,West,Email,2024-02-03,0
+1197,Daniel,Garcia,South,Paid Social,2022-06-05,0
+1198,Emily,White,South,Paid Social,2024-07-24,0
+1199,Ethan,Garcia,South,Organic Search,2022-03-22,0
+1200,Noah,Anderson,Midwest,Organic Search,2023-09-15,1

@@ -1,0 +1,81 @@
+product_id,product_name,category,cost,price,margin_pct
+1,Ceramic Planter,Home & Garden,7.93,79.63,90.0
+2,Classic Tee,Apparel,41.43,87.02,52.4
+3,Resistance Bands,Sports,18.13,138.14,86.9
+4,Slim Jeans,Apparel,16.73,69.55,75.9
+5,Hoodie,Apparel,15.78,84.29,81.3
+6,Scented Candle,Home & Garden,28.89,153.48,81.2
+7,Vitamin C Serum,Beauty,3.74,74.47,95.0
+8,Throw Pillow,Home & Garden,41.74,51.54,19.0
+9,Foam Roller,Sports,50.08,45.97,-8.9
+10,Polo Shirt,Apparel,46.73,79.58,41.3
+11,Face Moisturizer,Beauty,30.5,52.9,42.3
+12,Jump Rope,Sports,55.45,174.57,68.2
+13,Lip Balm Pack,Beauty,26.39,78.94,66.6
+14,Wall Clock,Home & Garden,80.82,25.77,-213.6
+15,Summer Dress,Apparel,20.1,26.14,23.1
+16,Cargo Pants,Apparel,11.12,46.35,76.0
+17,Bamboo Cutting Board,Home & Garden,44.38,101.99,56.5
+18,Windbreaker,Apparel,19.03,113.54,83.2
+19,Coffee Mug Set,Home & Garden,70.58,55.22,-27.8
+20,Eye Cream,Beauty,9.55,40.36,76.3
+21,Yoga Mat,Sports,88.92,175.95,49.5
+22,Air Purifier,Home & Garden,95.65,197.36,51.5
+23,Yoga Leggings,Apparel,7.83,50.18,84.4
+24,Flannel Shirt,Apparel,16.36,114.18,85.7
+25,Water Bottle 32oz,Sports,47.28,203.52,76.8
+26,Bluetooth Speaker,Electronics,330.73,394.14,16.1
+27,Parka,Apparel,18.06,75.26,76.0
+28,Classic Tee v2,Apparel,34.18,109.58,68.8
+29,Wireless Earbuds,Electronics,92.62,798.15,88.4
+30,Desk Organizer,Home & Garden,15.0,26.07,42.5
+31,Slim Jeans v2,Apparel,36.23,98.79,63.3
+32,Smart Watch,Electronics,39.26,336.21,88.3
+33,Gym Gloves,Sports,74.73,291.9,74.4
+34,Ankle Weights,Sports,8.47,221.8,96.2
+35,Picture Frame,Home & Garden,62.84,77.7,19.1
+36,Table Runner,Home & Garden,17.21,117.17,85.3
+37,USB-C Hub,Electronics,344.18,706.89,51.3
+38,Hoodie v2,Apparel,30.18,36.22,16.7
+39,Pull-Up Bar,Sports,118.43,103.56,-14.4
+40,Ceramic Planter v2,Home & Garden,70.56,50.92,-38.6
+41,Toner Mist,Beauty,23.46,72.29,67.5
+42,Scented Candle v2,Home & Garden,5.31,91.18,94.2
+43,Polo Shirt v2,Apparel,50.62,107.63,53.0
+44,Sunscreen SPF50,Beauty,14.88,14.63,-1.7
+45,Protein Shaker,Sports,128.21,43.98,-191.5
+46,Portable Charger,Electronics,41.21,620.45,93.4
+47,Exfoliating Scrub,Beauty,8.25,48.02,82.8
+48,Throw Pillow v2,Home & Garden,33.68,220.02,84.7
+49,LED Desk Lamp,Electronics,90.04,454.47,80.2
+50,Sheet Mask Set,Beauty,10.94,34.94,68.7
+51,Compression Socks,Sports,90.18,142.67,36.8
+52,Wall Clock v2,Home & Garden,18.23,67.8,73.1
+53,Webcam HD,Electronics,219.0,222.59,1.6
+54,Summer Dress v2,Apparel,9.69,82.37,88.2
+55,Cargo Pants v2,Apparel,49.49,105.68,53.2
+56,Windbreaker v2,Apparel,17.65,86.24,79.5
+57,Yoga Leggings v2,Apparel,12.61,113.42,88.9
+58,Bamboo Cutting Board v2,Home & Garden,55.94,199.39,71.9
+59,Rosehip Oil,Beauty,10.55,17.75,40.6
+60,Mechanical Keyboard,Electronics,162.58,400.27,59.4
+61,Charcoal Cleanser,Beauty,28.41,88.73,68.0
+62,Flannel Shirt v2,Apparel,25.51,52.61,51.5
+63,Resistance Bands v2,Sports,38.83,73.26,47.0
+64,Mouse Pad XL,Electronics,161.99,258.91,37.4
+65,Parka v2,Apparel,50.34,63.2,20.3
+66,Foam Roller v2,Sports,77.44,34.16,-126.7
+67,Jump Rope v2,Sports,114.01,291.32,60.9
+68,Yoga Mat v2,Sports,115.63,66.57,-73.7
+69,Phone Stand,Electronics,90.71,350.78,74.1
+70,Classic Tee v3,Apparel,24.38,118.5,79.4
+71,Slim Jeans v3,Apparel,43.7,64.41,32.2
+72,Bluetooth Speaker v2,Electronics,345.38,796.57,56.6
+73,Coffee Mug Set v2,Home & Garden,82.3,51.38,-60.2
+74,Hoodie v3,Apparel,52.51,77.08,31.9
+75,Air Purifier v2,Home & Garden,85.47,28.43,-200.6
+76,Desk Organizer v2,Home & Garden,59.18,215.39,72.5
+77,Polo Shirt v3,Apparel,52.13,26.17,-99.2
+78,Summer Dress v3,Apparel,34.68,86.87,60.1
+79,Cargo Pants v3,Apparel,12.02,108.81,89.0
+80,Windbreaker v3,Apparel,34.66,81.18,57.3
